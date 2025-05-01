@@ -28,25 +28,16 @@ For now, we need to two pages:
 ```mermaid
 classDiagram
     class Profile {
-        +String name
-        +String residence
-        +String contact_info
-        +String linkedin
-        +String github
-        +String portfolio
-        +void display_ui()
-        +void update_profile()
+        +display_ui()
+        +update_profile()
     }
 
     class JobApplication {
-        +String job_description
-        +Profile candidate_profile
-        +String generated_resume
-        +void generate_resume()
-        +void display_resume()
-        +void update_resume()
-        +void export_resume()
+        +generate_resume()
+        +display_resume()
+        +update_resume()
+        +export_resume()
     }
 
-    Profile --|> JobApplication : uses
+ 
 ```
