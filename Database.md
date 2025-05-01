@@ -17,10 +17,10 @@ This ensures that even if we change the database, we don't break the code.
 
 ```mermaid
 class ProfileDatabase:
-   + create(param_profileName:str, param_profile:dict)
-   + read(param_profileName:str)
-   + update(param_profileName:str, param_profile:dict)
-   + delete(param_profileName:str)
+   + create(param_profileName, param_profile)
+   + read(param_profileName)
+   + update(param_profileName, param_profile)
+   + delete(param_profileName)
 ```
 
 In future, we can have authentication wrapper written around these operations.
