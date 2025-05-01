@@ -40,13 +40,4 @@ graph TD;
     G -->|Allows user modifications| H[Editable Sections];
     G -->|Exports to PDF| I[PDF Exporter (LaTeX)];
     
-    style A fill:#f4d03f,stroke:#000,stroke-width:2px;
-    style B fill:#76D7C4,stroke:#000,stroke-width:2px;
-    style D fill:#76D7C4,stroke:#000,stroke-width:2px;
-    style E fill:#F5B041,stroke:#000,stroke-width:2px;
-    style C fill:#BB8FCE,stroke:#000,stroke-width:2px;
-    style F fill:#F7DC6F,stroke:#000,stroke-width:2px;
-    style G fill:#F7DC6F,stroke:#000,stroke-width:2px;
-    style H fill:#58D68D,stroke:#000,stroke-width:2px;
-    style I fill:#EC7063,stroke:#000,stroke-width:2px;
 ```
