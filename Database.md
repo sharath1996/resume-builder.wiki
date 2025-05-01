@@ -16,7 +16,7 @@ This ensures that even if we change the database, we don't break the code.
 **Class Diagram**
 
 ```mermaid
-class ProfileDatabase:
+class ProfileDatabase
    + create(param_profileName, param_profile)
    + read(param_profileName)
    + update(param_profileName, param_profile)
