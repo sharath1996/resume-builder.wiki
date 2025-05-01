@@ -26,30 +26,8 @@ Resume builder is a generative AI application which can build resumes tailored t
 
 The software architecture of the resume builder consists of multiple components:
 
-##### User Interface
+### User Interface
 
 For users to interact with application, we need a front end UI. A easy to build UI tool is streamlit. (This can be swapped with more sophisticated UI tools in future, but for now let's keep it simple)
 
-**_What should UI contain?_**
 
-For now, we need to two pages:
-
-- Profile creation and modification
-- Resume Generator for Job description
-
-**Features of Profile creation page** 
-
-- Ability to **C**reate, *R**ead, **U**pdate and **D**elete profiles from database.
-
-**Features of resume generator page**
-
-**Job Description**
-
-- A `text-box` to enter the job description
-- A  `Button` to hit enter!
-
-**Resume Preview**
-
-- A Preview of the resume (extracted and generated contents)
-- Users should be able to modify the sections
-- Button to export the resume as pdf
