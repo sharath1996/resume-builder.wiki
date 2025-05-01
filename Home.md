@@ -1,88 +1,70 @@
-# Resume Builder V0
+# 🚀 **Resume Builder: AI-Powered Resume Generation**
 
-## What is Resume builder?
+## 🔍 **Overview**
+Resume Builder is a generative AI application designed to create resumes tailored to specific job descriptions based on a candidate's profile. It streamlines the resume-writing process by intelligently selecting relevant experiences, skills, and achievements, ensuring that every resume is optimized for the target role. ✨
 
-Resume builder is a generative AI application which can build resumes tailored to job descriptions based on the candidate profile.
+## 🛠️ **Core Features**
+Resume Builder enables users to build comprehensive profiles that include:
 
+### 📇 **Personal Information**
+- 🏠 Name, residence, and contact details  
+- 🔗 LinkedIn, GitHub, and personal portfolio links  
 
-## What can Resume builder do?
+### 🎓 **Professional and Academic Background**
+- 💼 Work experience with detailed project contributions  
+- 🎓 Education details, including degrees and certifications  
 
-- Create a detailed user profile with following
+### 🎖 **Skills and Achievements**
+- 📜 Licenses, certifications, programming languages, and tools  
+- 🏆 Patents, publications, awards, and public speaking engagements  
+- 🎨 Personal interests to personalize the profile  
 
-  - Personal details such as name, place of residence, contact info, LinkedIn, GitHub and personal profiles.
-  - Work experience with detailed project and contribution info
-  - Education Details
-  - Licenses and Certifications
-  - Skills
-  - Achievements - Patents, Publications, Awards, Talks
-  - Interests
+### 🎯 **Resume Tailoring**
+- 📌 Profile categorization: *Student, Entry-level, Mid-senior, Senior management, Executive*  
+- 📝 Resume customization based on the job description and profile category  
 
-- From the profile details resume generator should be able to generate the following
-  - Profile Category: Student, Entry level, mid-senior, senior management, executive
-  - Tailored resume according to the given job description and profile category
+## 🏗️ **Software Architecture**
+The Resume Builder application consists of multiple components, ensuring scalability and flexibility.
 
+### 💻 **1. User Interface**
+A front-end UI enables users to interact with the application. Currently, **Streamlit** is chosen for its ease of use, but future iterations can integrate more sophisticated UI frameworks.
 
-## How to build? 
+### 🔁 **2. REST APIs**
+Since UI frameworks may evolve, the system relies on REST APIs for seamless interaction. Key API functionalities include:
+- 🗂️ **Profile Database Operations**: CRUD operations to manage user profiles  
+- 📝 **Job Description Handling**: Updating job descriptions for tailored resumes  
+- 🔄 **Resume Generation**: JSON-based resume creation and modification  
+- 📄 **Resume Exporting**: Converting resumes into PDF format  
 
-The software architecture of the resume builder consists of multiple components:
+### 🗄️ **3. Scalable Profile Database**
+The application requires a scalable database capable of storing structured information in **JSON format**. **MongoDB** is selected for its flexibility, supporting:
+- 🗃️ **User profile information (single dict)**  
+- 📁 **Job applications (list of dicts)**  
+- 📑 **Stored job descriptions and generated resumes**  
 
-### User Interface
+## ⚙️ **Resume Generation Workflow**
+The Resume Builder follows a structured approach to creating optimized resumes.
 
-For users to interact with application, we need a front end UI. A easy to build UI tool is streamlit. (This can be swapped with more sophisticated UI tools in future, but for now let's keep it simple)
+### 🏷️ **1. Profile Categorization**
+Candidate resumes are classified into key categories:
+- 👨‍🎓 **Graduates with no experience**  
+- 🧑‍🎓 **Graduates with previous experience** *(initial support for this category)*  
+- 🏗️ **Entry-level candidates & junior professionals**  
+- 🚀 **Experienced professionals** *(initial support for this category)*  
+- 🎩 **Senior & executive management**  
 
-### Rest APIs
+Each category follows a tailored resume template, emphasizing key information relevant to the candidate's career level.
 
-Since, we are thinking of switching the streamlit with something else, we need to create Rest APIs so that any UI frameworks can work on. 
-As of today, we need Rest APIs for:
+### 🤖 **2. AI-Powered Resume Creation**
+The generative AI performs the following tasks based on the job description:
+- 🏷️ **Generating a profile headline**  
+- 🔍 **Selecting relevant projects, skills, and tools**  
+- 🏆 **Filtering achievements (publications, patents, talks) that enhance the application**  
 
-- CRUD operations of profile database
-- Update the Job Description
-- Generate the json resume
-- Modify the json resume
-- Generate pdf resume
+After generation, users can **review and modify** the resume to refine details before submission. ✍️
 
-### Profile database
+### 📄 **3. Resume Exporter**
+Since JSON resumes are not directly usable for job applications, the Resume Builder converts them into **PDF format** using **LaTeX**, ensuring professional layout and presentation.
 
-Since we are thinking as product, we need to store the details in a scalable database.
-All we need to do is use a good scalable database which can store information in json format. 
-**MongoDB** is a easy choice for this and the database should contain the following per `user`
-
-- Profile information (Single Dict)
-- Job Application (List of dicts)
-  - Job description
-  - Generated Json resume
-
-### Resume Builder (This is the core)
-
-The intention of this project is to tailor your resume according to the job description; thus we need the following:
-
-**Categorization of profile**
-
-By looking at the resume, can we categorize the profile into one of the following:
-
-- Graduates with no experience
-- Graduates with previous experience
-- Entry level candidates and junior roles 
-- Experienced candidates
-- Senior Management
-- Executive management
-
-To start with, we will support `Graduates with previous experience` and `Experienced candidates`
-
-We can have a template defined for each of the category (highlighting what is needed at each level is the key).
-
-**Generation of Json resume**
-
-By looking at the job description, generative AI should perform the following:
-
-- Generate a profile headline?
-- Select the projects based on the profile category which are relevant to the job description.
-- Select skills, tools and programming languages from the projects that are relevant to the job description. 
-- Select papers, patents, talks and other achievements that are relevant to the job description.
-
-Once this is generated, we can then ask for user to review and modify it as needed for his job!
-
-### Resume Exporter
-
-At last, we cannot apply to job with json resumes, so we then create a pdf resume based on `Latex` give it to user!
-
+## 🎯 **Conclusion**
+Resume Builder transforms the traditional resume-writing process with AI-driven optimization, enabling candidates to create high-impact resumes with minimal effort. By tailoring resumes to job descriptions and career levels, it enhances applicant visibility and competitiveness in the hiring process. 🚀
