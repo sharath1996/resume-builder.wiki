@@ -26,18 +26,27 @@ For now, we need to two pages:
 ## Architecture
 
 ```mermaid
-graph TD;
-    A[User] -->|Enters details| B[Profile Creation Page];
-    B -->|Stores data| C[Profile Database];
-    B -->|Retrieves data| C;
+classDiagram
+    class Profile {
+        +String name
+        +String residence
+        +String contact_info
+        +String linkedin
+        +String github
+        +String portfolio
+        +void display_ui()
+        +void update_profile()
+    }
 
-    A -->|Enters job description| D[Resume Generator Page];
-    D -->|Processes input| E[AI Resume Generator];
-    E -->|Fetches profile| C;
-    E -->|Selects relevant details| F[Resume Components];
-    
-    F -->|Displays preview| G[Resume Preview];
-    G -->|Allows user modifications| H[Editable Sections];
-    G -->|Exports to PDF| I[PDF Exporter];
+    class JobApplication {
+        +String job_description
+        +Profile candidate_profile
+        +String generated_resume
+        +void generate_resume()
+        +void display_resume()
+        +void update_resume()
+        +void export_resume()
+    }
 
+    Profile --|> JobApplication : uses
 ```
