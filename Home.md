@@ -18,7 +18,7 @@ architecture-beta
     group api(cloud)[Rest API]
 
     service profileDB(database)[Database] in api
-    service resumebuilder(hugeicons:ai-generative)[Resume Builder] in api
+    service resumebuilder(gravity-ui:circle-letter-k)[Resume Builder] in api
     
 
     
