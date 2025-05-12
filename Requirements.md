@@ -29,17 +29,37 @@
 
 #### UI
 
+- There shall be a dedicated page for the profile view, creation, modification and deletion.
+- There shall be a dedicated page for users to enter the job description or fetch from the users.
+- There shall be a dedicated page for users to handle the payments redirected from profile.
+
 #### Database
+
+- Database shall be available for user profiles and all the information shall be stored.
+- This database shall be able to create, update, read and delete the user profiles and job applications.
 
 #### AI Services
 
+- There shall be an AI Service which can review the profile based on standard resume guidelines and provide the feedback.
+- There shall be an AI Service which can review the job description and generate a json resume
+- There shall be an AI Service which can self-correct and accept feedback from the users.
+
 #### Resume Exporters
+
+- There shall be a mechanism to choose the resume templates.
+- There shall be a mechanism to export the give resume contents to selected PDFs.
 
 #### Payment and Billing
 
 ## Component
 
 #### UI - Profile
+
+- Users shall be authenticated before performing any kind of profile operations.
+- Users shall be able to create a new profile.
+- Users shall be able to view an existing profile.
+- Users shall be able to update an existing profile.
+- Users shall be able to delete an existing profile.
 
 #### UI - Resume Creator
 
