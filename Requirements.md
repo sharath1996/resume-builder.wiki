@@ -2,8 +2,6 @@
 
 ## Stake Holder level requirement(s)
 
-### User Interactions
-
 #### Profile Handling
 
 - The user shall be able to create, view, modify and delete the profile.
@@ -27,4 +25,33 @@
 - Users shall be billed on usage basis of GAIReS Services.
 - There shall be a model developed for billing of the GAIReS services.
 
-## Component Level Requirements
+## System Level Requirements
+
+#### UI
+
+#### Database
+
+#### AI Services
+
+#### Resume Exporters
+
+#### Payment and Billing
+
+## Component
+
+#### UI - Profile
+
+#### UI - Resume Creator
+
+#### DB - Profile and Job Apps
+
+#### AI Service - Profile Reviewer
+
+#### AI Service - Resume Generator
+
+#### Resume Exporter - Templates
+
+#### Resume Exporter - Rendering and Editing
+
+#### Payment and Billing
+
